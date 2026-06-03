@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melissa's Botanicals — Stabilize & Rebuild Proposal</title>
+<style>
+  :root{
+    --ink:#1f1b24;
+    --muted:#5d5766;
+    --soft:#8a8392;
+    --bg:#ffffff;
+    --panel:#faf8fc;
+    --line:#ece8f1;
+    --accent:#5b4b7a;
+    --accent-soft:#efeaf6;
+    --sage:#6f7d63;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:0 24px}
+  header.hero{
+    padding:88px 0 56px;
+    border-bottom:1px solid var(--line);
+  }
+  .kicker{
+    text-transform:uppercase;
+    letter-spacing:.16em;
+    font-size:12px;
+    font-weight:600;
+    color:var(--accent);
+    margin-bottom:18px;
+  }
+  h1{
+    font-size:clamp(32px,5vw,46px);
+    line-height:1.1;
+    font-weight:700;
+    letter-spacing:-0.02em;
+    margin-bottom:20px;
+  }
+  .lede{font-size:19px;color:var(--muted);max-width:60ch}
+  .meta{
+    margin-top:28px;
+    font-size:14px;
+    color:var(--soft);
+    display:flex;gap:24px;flex-wrap:wrap;
+  }
+  .meta b{color:var(--ink);font-weight:600}
+  section{padding:48px 0;border-bottom:1px solid var(--line)}
+  h2{
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    color:var(--sage);
+    font-weight:700;
+    margin-bottom:20px;
+  }
+  h3{font-size:22px;font-weight:650;letter-spacing:-0.01em;margin:0 0 10px}
+  p{color:var(--muted);margin-bottom:14px}
+  p.tight{margin-bottom:0}
+  strong{color:var(--ink);font-weight:650}
+  ul{list-style:none;margin:0 0 4px}
+  li{
+    position:relative;padding-left:26px;margin-bottom:11px;color:var(--muted);
+  }
+  li::before{
+    content:"";position:absolute;left:4px;top:11px;
+    width:7px;height:7px;border-radius:50%;background:var(--accent);
+  }
+  li strong{color:var(--ink)}
+  .card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:26px 26px 22px;
+    margin-bottom:18px;
+  }
+  .card:last-child{margin-bottom:0}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:600px){.grid2{grid-template-columns:1fr}}
+  .pill{
+    display:inline-block;font-size:12px;font-weight:600;
+    color:var(--accent);background:var(--accent-soft);
+    padding:4px 12px;border-radius:999px;margin-bottom:14px;
+  }
+  table{width:100%;border-collapse:collapse;margin-top:6px;font-size:15px}
+  th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);font-weight:600}
+  td strong{display:block;margin-bottom:2px}
+  td .sub{font-size:13px;color:var(--soft)}
+  .price-row td:last-child{font-weight:650;color:var(--ink);white-space:nowrap}
+  .reco{
+    margin-top:12px;font-size:14px;color:var(--accent);
+    background:var(--accent-soft);border-radius:10px;padding:12px 16px;
+  }
+  .invest{
+    background:var(--ink);color:#fff;border-radius:18px;padding:36px 32px;
+  }
+  .invest h2{color:#b9aed0}
+  .invest .figure{font-size:42px;font-weight:700;letter-spacing:-0.02em;margin:6px 0 14px}
+  .invest p{color:#cfc8d8}
+  .invest strong{color:#fff}
+  .invest .note{font-size:13px;color:#9990a8;margin-top:14px}
+  .steps{counter-reset:s}
+  .step{position:relative;padding-left:46px;margin-bottom:22px}
+  .step::before{
+    counter-increment:s;content:counter(s);
+    position:absolute;left:0;top:-2px;
+    width:30px;height:30px;border-radius:50%;
+    background:var(--accent-soft);color:var(--accent);
+    font-weight:700;font-size:14px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .step h3{font-size:17px;margin-bottom:3px}
+  .step p{margin:0;font-size:15px}
+  .cta{padding:56px 0 80px;text-align:center;border-bottom:none}
+  .cta h3{font-size:26px;margin-bottom:12px}
+  .cta p{max-width:48ch;margin:0 auto 8px}
+  .sig{margin-top:30px;font-size:15px;color:var(--ink)}
+  .sig b{font-weight:650}
+  .small{font-size:13px;color:var(--soft)}
+  .outof li::before{background:var(--soft)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Proposal · Melissa's Botanicals</div>
+    <h1>Get off GoDaddy. Onto stable, secure hosting. A clean site that keeps everything you've built.</h1>
+    <p class="lede">A focused project to move you to a reliable one-stop host, get your email and SEO actually working, and migrate your site into a clean, modern build, while keeping your WooCommerce store and all your products exactly as they are.</p>
+    <div class="meta">
+      <span>Prepared for <b>Melissa Farris</b></span>
+      <span>By <b>Josh Sundby</b></span>
+      <span><b>June 2026</b></span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What I heard from you</h2>
+    <p>You are not looking to start a big, drawn-out project right now. You need your site stable, working, and off GoDaddy, handled cleanly by someone you trust. Here is what that comes down to:</p>
+    <ul>
+      <li>Get <strong>off GoDaddy</strong> as soon as possible, onto a host that actually keeps up.</li>
+      <li>One <strong>secure, one-stop host</strong>, not a stack of services to manage.</li>
+      <li><strong>Working email</strong> on your domain.</li>
+      <li><strong>Real SEO</strong>, so your products can actually be found.</li>
+      <li>A site that simply <strong>works</strong>: pages load, the cart works, nothing broken.</li>
+      <li>And to do it <strong>without it eating your time</strong>, you are stretched thin and that has to be respected.</li>
+    </ul>
+    <p class="tight">This proposal is built around exactly that. Nothing more, nothing you did not ask for.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What we'll do</h2>
+
+    <div class="card">
+      <span class="pill">You keep your store</span>
+      <h3>Keep your WooCommerce backend, intact</h3>
+      <p class="tight">All 115 products, your customers, and your order history carry over untouched. You keep the same admin you already know. We are cleaning up and rebuilding around your store, not replacing it or making you learn something new.</p>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Migrate off GoDaddy</h3>
+        <p class="tight">Move your full site to SiteGround on a staging copy first. Your current site stays live the whole time. Nothing goes down until the new one is tested and ready.</p>
+      </div>
+      <div class="card">
+        <h3>Fix what's broken</h3>
+        <p class="tight">Missing pages, the broken cart, the security gaps. Building clean leaves the old tangle behind instead of patching around it.</p>
+      </div>
+      <div class="card">
+        <h3>Product migration</h3>
+        <p class="tight">Your products, pages, and photography move into a fresh, clean install, fast, modern, and cohesive, built from what you already have so it barely asks anything of your time.</p>
+      </div>
+      <div class="card">
+        <h3>Email that works</h3>
+        <p class="tight">Proper inbox email on your domain, plus the behind-the-scenes email that sends order receipts to your customers. Both set up and tested.</p>
+      </div>
+      <div class="card">
+        <h3>SEO dialed in</h3>
+        <p class="tight">Yoast configured properly, search titles and descriptions written for all 115 products, sitemaps fixed, and Google Search Console connected so you start showing up.</p>
+      </div>
+      <div class="card">
+        <h3>Secure and backed up</h3>
+        <p class="tight">SSL, a CDN for speed, a firewall, and automatic daily backups, all included in the host. Set once, runs itself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The host I recommend</h2>
+    <h3>SiteGround GrowBig</h3>
+    <p>SiteGround is a true one-stop host: hosting, email, CDN, SSL, security, and daily backups all in one place, one bill, one support line. No separate services to juggle. The <strong>GrowBig</strong> plan is the right fit for a store like yours, it has the resources WooCommerce needs, room for your product photos, and the staging tools that let me build your new site safely alongside the live one.</p>
+    <table>
+      <tr><th>Plan</th><th>Best for</th><th>Cost</th></tr>
+      <tr class="price-row"><td><strong>StartUp</strong><span class="sub">10GB · 1 site · ~10k visits</span></td><td>A single small site, no staging room</td><td>~$18/mo</td></tr>
+      <tr class="price-row"><td><strong>GrowBig</strong> <span class="sub">50GB · staging · ~100k visits · recommended</span></td><td>WooCommerce stores like yours</td><td>~$30/mo</td></tr>
+      <tr class="price-row"><td><strong>GoGeek</strong><span class="sub">100GB · ~400k visits</span></td><td>High-traffic stores (more than you need today)</td><td>~$45/mo</td></tr>
+    </table>
+    <div class="reco">My recommendation: <strong>GrowBig</strong>. You pay SiteGround directly (intro pricing runs around $5/mo for the first term, then about $30/mo). This is separate from my fee. Buy a longer term up front to lock the lower rate.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Your email choices</h2>
+    <p>You have two good options. We decide once, set it up, and it just works.</p>
+    <table>
+      <tr><th>Option</th><th>What you get</th><th>Cost per address</th></tr>
+      <tr class="price-row">
+        <td><strong>SiteGround email</strong><span class="sub">Included with hosting</span></td>
+        <td>Unlimited email addresses on your domain, basic webmail. Simple and reliable.</td>
+        <td><strong>Free</strong><span class="sub">no extra cost</span></td>
+      </tr>
+      <tr class="price-row">
+        <td><strong>Google Workspace</strong><span class="sub">Business Starter</span></td>
+        <td>Gmail interface, Drive, Calendar, Meet, and the best deliverability so your mail lands in inboxes, not spam.</td>
+        <td><strong>$6/mo</strong><span class="sub">per address, billed annually</span></td>
+      </tr>
+    </table>
+    <div class="reco">My recommendation: <strong>Google Workspace ($6/mo)</strong> for your main business address, since deliverability matters when you are emailing customers. Use the free SiteGround email for any extra or secondary addresses. So one main inbox runs $6/mo, two runs $12/mo, and so on.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What I need from you to start</h2>
+    <p>Almost all of the work is on me. To begin and to keep this on the lower end of the price, I need clean access up front:</p>
+    <ul>
+      <li><strong>GoDaddy account access</strong>, both the hosting and the domain.</li>
+      <li><strong>WordPress admin login</strong> to your current site.</li>
+      <li><strong>Confirmation you control the domain</strong> at the registrar, in your name and unlocked.</li>
+      <li><strong>Your Stripe API keys</strong>, or access to your Stripe dashboard. Your store runs on Stripe, so that is the one payment piece I need for checkout to work on the new site.</li>
+      <li>A <strong>small amount of your time</strong> for sign-off at two or three key points. That is the extent of what is asked of you.</li>
+    </ul>
+    <p class="tight small">Note: if domain ownership turns out to be tangled from the identity theft, untangling it is handled separately. It sits upstream of the migration and is not part of this fee.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Timeline</h2>
+    <div class="steps">
+      <div class="step"><h3>Migrate &amp; secure</h3><p>Copy your site to SiteGround on staging. Current site stays live.</p></div>
+      <div class="step"><h3>Rebuild clean</h3><p>Build the new front end from your existing content. Fix the breakage.</p></div>
+      <div class="step"><h3>Email &amp; SEO</h3><p>Email working, Yoast and all 115 products optimized, Search Console connected.</p></div>
+      <div class="step"><h3>Test &amp; launch</h3><p>Full checkout test, your sign-off, then we flip it live and watch it for 48 hours.</p></div>
+    </div>
+    <p class="tight"><strong>About 2 to 3 weeks</strong> from greenlight and access. Most of that runs in the background without needing you.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="invest">
+      <h2>Investment</h2>
+      <div class="figure">$6,000 – $8,000</div>
+      <p>The range depends on ease. <strong>Clean access, clear domain control, and no deep hidden breakage</strong> lands it near $6,000. Tangled access, domain recovery, or heavy repair work pushes toward $8,000. I will confirm where you land before any work begins.</p>
+      <p><strong>Hosting (~$30/mo)</strong> and any <strong>Google Workspace ($6/mo per address)</strong> are paid by you directly to those providers, and are separate from this fee.</p>
+      <p class="note">Terms: 50% to begin, 50% on launch.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Not included (so we're clear)</h2>
+    <ul class="outof">
+      <li>New product photography.</li>
+      <li>Domain ownership recovery, if the identity-theft situation requires it.</li>
+      <li>Ongoing monthly maintenance. Available as an optional retainer if you want it.</li>
+    </ul>
+  </div>
+</section>
+
+<section style="border-bottom:none;padding-bottom:84px">
+  <div class="wrap">
+    <h2>How we start</h2>
+    <p>No call needed to get going. The path is simple:</p>
+    <div class="steps">
+      <div class="step"><h3>You confirm</h3><p>Reply that the $6,000 to $8,000 range and the terms (50% to begin, 50% on launch) work for you.</p></div>
+      <div class="step"><h3>You send access</h3><p>Email me login credentials for your GoDaddy account and your WordPress admin. That lets me look under the hood and confirm exactly where in the range this lands.</p></div>
+      <div class="step"><h3>I send the invoice</h3><p>You get a clear proposal and invoice. Your 50% deposit starts the work.</p></div>
+      <div class="step"><h3>We build</h3><p>About two to three weeks to launch from there, depending on what we run into.</p></div>
+    </div>
+    <p>And if I missed anything, or your expectations are different anywhere, just tell me. I would rather get it right up front than assume.</p>
+    <div class="sig">
+      <b>Josh Sundby</b><br>
+      <span class="small">j.sundby@gmail.com · 612-325-4535</span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
